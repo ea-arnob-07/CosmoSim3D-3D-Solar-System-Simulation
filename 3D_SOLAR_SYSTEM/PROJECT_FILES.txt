@@ -1,0 +1,5 @@
+CosmoSim3D_FreeGLUT/
+├── main.c              # Complete C + OpenGL + FreeGLUT source (~1700 lines)
+├── CosmoSim3D.exe      # Compiled executable (MSYS2 MinGW64)
+├── README.txt          # Full documentation (setup, controls, technical)
+└── PROJECT_FILES.txt   # This file
